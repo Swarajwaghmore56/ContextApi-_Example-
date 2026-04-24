@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+.navbar{
+    height:70px;
+    border:2px solid black;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:black;
+    margin-left:25px;
+    font-size:18px;
+}
+
+.nav-links a:hover{
+    color:blue;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+.hero-text h2{
+    font-size:30px;
+    color:gray;
+}
+
+.hero-text p{
+    font-size:18px;
+    width:500px;
+    line-height:28px;
+}
+
+/* Image hover zoom effect */
+
+.hero-img{
+    overflow:hidden;
+    border-radius:50%;
+}
+
+.hero img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    transition:0.5s;
+}
+
+.hero img:hover{
+    transform:scale(1.1);
+}
+
+/* Footer */
+
+footer{
+    background:rgb(168, 147, 147);
+    color:rgb(88, 76, 76);
+    text-align:center;
+    padding:25px;
+}
+
+.social-icons{
+    margin-top:10px;
+}
+
+.social-icons a{
+    color:white;
+    font-size:22px;
+    margin:0 15px;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    color:skyblue;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">Portfolio</div>
+
+<div class="nav-links">
+<a href="">Home</a>
+<a href="">Skills</a>
+<a href="">Projects</a>
+<a href="">Resume</a>
+<a href="">Contact</a>
+</div>
+
+</div>
+
+
+<div class="hero">
+
+<div class="hero-text">
+<h1>Hi, I'm Swaraj Waghmore</h1>
+<h2>Software Developer</h2>
+
+<p>
+I am a passionate Software Developer with skills in HTML, CSS, JavaScript and PHP.
+I love creating responsive and modern websites. Currently I am learning full stack
+web development and looking for opportunities to grow in the IT industry.
+</p>
+
+</div>
+
+<div class="hero-img">
+<img src="swaraj.jpeg">
+</div>
+
+</div>
+
+
+<footer>
+
+<h3>Connect With Me</h3>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="mailto:waghmoreswaraj@gmail.com"><i class="fas fa-envelope"></i></a>
+
+<a href="https://wa.me/917058860642"><i class="fab fa-whatsapp"></i></a>
+
+</div>
+
+<p>© 2026 Swaraj Waghmore</p>
+
+</footer>
+
+</body>
+</html>
